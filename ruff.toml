@@ -1,0 +1,5 @@
+line-length = 100
+
+[lint]
+# import 정렬(isort)만 사용. 미사용 import 제거(F401)는 켜지 않음.
+select = ["I"]
